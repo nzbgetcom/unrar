@@ -14,6 +14,7 @@ jobs:
       actions: write
     with:
       unpackers: unrar
-      unrar-version: "7.23"
-      unrar-src-version: "7.2.7"
-      release-tag: v7.23
+      platforms: linux android freebsd windows
+      unrar-version: "7.30"
+      unrar-src-version: "7.3.3"
+      release-tag: v7.30
